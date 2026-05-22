@@ -1,0 +1,33 @@
+{
+  "name": "birthday-reminder",
+  "version": "1.0.0",
+  "description": "Birthday Reminder App - WhatsApp & Email Notifications",
+  "scripts": {
+    "dev": "concurrently \"npm run server:dev\" \"npm run client:dev\"",
+    "start": "npm run server:start",
+    "server:start": "cd server && npm start",
+    "server:dev": "cd server && npm run dev",
+    "server:install": "cd server && npm install",
+    "server:test": "cd server && npm test",
+    "client:start": "cd client && npm start",
+    "client:dev": "cd client && npm start",
+    "client:build": "cd client && npm run build",
+    "client:install": "cd client && npm install",
+    "install:all": "npm run server:install && npm run client:install",
+    "build": "npm run client:build"
+  },
+  "keywords": [
+    "birthday",
+    "reminder",
+    "whatsapp",
+    "email",
+    "mern",
+    "react",
+    "nodejs"
+  ],
+  "author": "Parth Garg",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
